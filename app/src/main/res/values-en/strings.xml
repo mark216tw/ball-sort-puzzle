@@ -1,0 +1,199 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Ball Sort Puzzle</string>
+
+    <!-- Navigation & Common -->
+    <string name="cd_back">Back</string>
+    <string name="cd_settings">Settings</string>
+    <string name="cd_skins">Themes</string>
+    <string name="cd_levels">Select level</string>
+    <string name="cd_daily">Daily challenge</string>
+    <string name="cd_daily_pending">Daily challenge (not completed today)</string>
+    <string name="cd_tube">Tube %1$d</string>
+    <string name="cd_tube_selected">Tube %1$d (selected)</string>
+    <string name="cd_tube_completed">Tube %1$d (completed)</string>
+    <string name="cd_tube_empty">Empty tube</string>
+    <string name="cd_tube_contents">Contents: %1$s</string>
+    <string name="cd_ball_hidden">Hidden ball</string>
+    <string name="cd_star_rating">%1$d out of 3 stars</string>
+
+    <string name="ball_color_red">Red ball</string>
+    <string name="ball_color_blue">Blue ball</string>
+    <string name="ball_color_yellow">Yellow ball</string>
+    <string name="ball_color_green">Green ball</string>
+    <string name="ball_color_purple">Purple ball</string>
+    <string name="ball_color_orange">Orange ball</string>
+    <string name="ball_color_cyan">Cyan ball</string>
+    <string name="ball_color_pink">Pink ball</string>
+    <string name="ball_color_lime">Lime ball</string>
+    <string name="ball_color_indigo">Indigo ball</string>
+    <string name="ball_color_brown">Brown ball</string>
+    <string name="ball_color_teal">Teal ball</string>
+
+    <!-- Game Screen -->
+    <string name="level_title">Level %1$d</string>
+    <string name="daily_title">Daily Challenge</string>
+    <string name="daily_subtitle">%1$s · Moves: %2$d</string>
+    <string name="moves_count">Moves: %1$d</string>
+    <string name="level_badge_mystery">Mystery</string>
+    <string name="level_badge_challenge">Challenge</string>
+    <string name="level_badge_daily">Daily</string>
+    <string name="level_hint_mystery">Bottom balls are hidden. Move the balls above them to reveal their colors.</string>
+    <string name="level_hint_challenge">A hard multi-color layout. Use undo and empty tubes wisely.</string>
+    <string name="level_hint_daily">A fixed daily layout. Complete it to build your daily streak.</string>
+
+    <!-- Bottom Actions -->
+    <string name="action_undo">Undo</string>
+    <string name="action_restart">Restart</string>
+    <string name="action_hint">Hint</string>
+    <string name="action_add_tube">+1 Tube</string>
+    <string name="action_add_tube_used">Tube added</string>
+    <string name="hint_no_move">No obvious move found. Try undo or add an extra tube.</string>
+    <string name="hint_suggested">Try moving from tube %1$d to tube %2$d</string>
+    <string name="stuck_banner_title">No useful moves left</string>
+    <string name="stuck_banner_desc">You can undo a few moves, restart, or add a buffer tube.</string>
+    <string name="restart_dialog_title">Restart this level?</string>
+    <string name="restart_dialog_message">Current progress will be cleared and the board reset.</string>
+    <string name="action_confirm_restart">Restart</string>
+    <string name="exit_back_prompt">Press back again to exit</string>
+
+    <!-- Tutorial -->
+    <string name="tutorial_title">How to Play</string>
+    <string name="tutorial_progress">Step %1$d of %2$d</string>
+    <string name="tutorial_step1_title">Sort the balls</string>
+    <string name="tutorial_step1_desc">Tap a tube to pick up its top ball, then tap another tube to drop it. You can only drop onto an empty tube or a ball of the same color.</string>
+    <string name="tutorial_step2_title">Complete a tube</string>
+    <string name="tutorial_step2_desc">Fill each tube with 4 balls of the same color. Complete every color to win!</string>
+    <string name="tutorial_step3_title">Stuck? Use help</string>
+    <string name="tutorial_step3_desc">When stuck, use undo, hint, or +1 tube. Mystery ‘?’ balls reveal their color when the balls above are moved.</string>
+    <string name="tutorial_next">Next</string>
+    <string name="tutorial_start">Start</string>
+    <string name="tutorial_skip">Skip</string>
+
+    <!-- Win Dialog -->
+    <string name="win_title">Level Complete!</string>
+    <string name="win_subtitle">Cleared level %1$d in %2$d moves</string>
+    <string name="win_new_best">New best for this level!</string>
+    <string name="win_unlocked_skin">New skin unlocked: %1$s</string>
+    <string name="win_next_level">Next Level</string>
+    <string name="win_replay">Play Again</string>
+    <string name="win_daily_title">Daily Challenge Complete!</string>
+    <string name="win_daily_subtitle">Completed the %1$s challenge in %2$d moves</string>
+    <string name="win_daily_streak">%1$d-day streak</string>
+    <string name="win_back_to_classic">Back to Classic</string>
+
+    <!-- Level Select Screen -->
+    <string name="levels_title">Select Level</string>
+    <string name="levels_daily_card_title">Today’s Daily Challenge</string>
+    <string name="levels_daily_card_completed">Completed today · %1$d-day streak (best %2$d)</string>
+    <string name="levels_daily_card_pending">%1$s · %2$d-day streak (best %3$d)</string>
+    <string name="levels_daily_play">Start</string>
+    <string name="levels_daily_replay">Play Again</string>
+    <string name="levels_section_classic">Classic levels (unlocked to level %1$d)</string>
+    <string name="levels_chapter_title">Chapter %1$d</string>
+    <string name="levels_best_moves">Best %1$d moves</string>
+    <string name="levels_not_cleared">Not cleared</string>
+    <string name="levels_locked">Locked</string>
+    <string name="cd_level_card">Level %1$d</string>
+    <string name="cd_level_locked">Level %1$d (locked)</string>
+
+    <!-- Skins Screen -->
+    <string name="skins_title">Themes &amp; Skins</string>
+    <string name="skins_preview_title">Live Preview</string>
+    <string name="skins_ball_section">Ball Styles</string>
+    <string name="skins_tube_section">Tube Styles</string>
+    <string name="skin_locked_hint">Clear level %1$d to unlock</string>
+    <string name="skin_selected">In Use</string>
+    <string name="skin_unlocked">Unlocked</string>
+
+    <string name="ball_skin_classic">Classic Gloss</string>
+    <string name="ball_skin_candy">Candy Stripes</string>
+    <string name="ball_skin_gem">Geometric Gem</string>
+    <string name="ball_skin_planet">Starry Planet</string>
+
+    <string name="tube_skin_glass">Classic Glass</string>
+    <string name="tube_skin_neon">Neon Frame</string>
+    <string name="tube_skin_wood">Retro Wood</string>
+
+    <!-- Settings Screen -->
+    <string name="settings_title">Settings</string>
+    <string name="settings_section_display">Display &amp; Theme</string>
+    <string name="settings_theme_mode">Theme</string>
+    <string name="theme_mode_system">Follow System</string>
+    <string name="theme_mode_light">Light</string>
+    <string name="theme_mode_dark">Dark</string>
+    <string name="settings_dynamic_color">Dynamic Color (Material You)</string>
+    <string name="settings_dynamic_color_desc">Match the interface colors to your wallpaper</string>
+    <string name="settings_colorblind">Colorblind Symbols</string>
+    <string name="settings_colorblind_desc">Show numbers on balls to help distinguish colors</string>
+    <string name="settings_auto_multi_move">Auto Move Same Color</string>
+    <string name="settings_auto_multi_move_desc">Automatically move all contiguous same-color balls into the target tube</string>
+
+    <string name="settings_section_feedback">Sound &amp; Haptics</string>
+    <string name="settings_sound">Sound Effects</string>
+    <string name="settings_sound_desc">Play sounds when picking, dropping, and winning</string>
+    <string name="settings_haptics">Haptic Feedback</string>
+    <string name="settings_haptics_desc">Vibrate on taps and tube interactions</string>
+
+    <string name="settings_section_data">Records &amp; More</string>
+    <string name="settings_stats_title">Play Stats</string>
+    <string name="settings_stats_summary">Highest level %1$d · %2$d clears · %3$d moves</string>
+    <string name="settings_daily_stats_summary">%1$d daily challenges completed · %2$d-day streak (best %3$d)</string>
+    <string name="settings_reset_progress">Reset Progress</string>
+    <string name="settings_reset_progress_desc">Return to level 1 and clear stats and skin unlocks</string>
+    <string name="settings_reset_dialog_title">Reset progress?</string>
+    <string name="settings_reset_dialog_message">This clears your current progress and stats and returns you to level 1. This cannot be undone.</string>
+    <string name="action_cancel">Cancel</string>
+    <string name="action_confirm_reset">Reset</string>
+    <string name="settings_achievements">Achievements</string>
+    <string name="settings_achievements_desc">View unlocked game achievements</string>
+    <string name="settings_about">About</string>
+    <string name="settings_about_desc">Version, licenses, and privacy</string>
+
+    <!-- Achievements Screen -->
+    <string name="achievements_title">Achievements</string>
+    <string name="achievements_summary">Unlocked %1$d of %2$d achievements</string>
+    <string name="achievement_unlocked">Unlocked</string>
+    <string name="achievement_locked">Locked</string>
+
+    <string name="achievement_first_win_title">First Clear</string>
+    <string name="achievement_first_win_desc">Complete your first level.</string>
+    <string name="achievement_win_10_title">Getting the Hang of It</string>
+    <string name="achievement_win_10_desc">Clear levels 10 times.</string>
+    <string name="achievement_win_50_title">Sorting Master</string>
+    <string name="achievement_win_50_desc">Clear levels 50 times.</string>
+    <string name="achievement_reach_10_title">Top Ten</string>
+    <string name="achievement_reach_10_desc">Unlock level 10.</string>
+    <string name="achievement_reach_25_title">Quarter Century</string>
+    <string name="achievement_reach_25_desc">Unlock level 25.</string>
+    <string name="achievement_daily_first_title">Daily Debut</string>
+    <string name="achievement_daily_first_desc">Complete your first daily challenge.</string>
+    <string name="achievement_streak_3_title">Three in a Row</string>
+    <string name="achievement_streak_3_desc">Complete daily challenges 3 days in a row.</string>
+    <string name="achievement_streak_7_title">Seven in a Row</string>
+    <string name="achievement_streak_7_desc">Complete daily challenges 7 days in a row.</string>
+    <string name="achievement_perfect_5_title">Perfectionist</string>
+    <string name="achievement_perfect_5_desc">Earn 3 stars on 5 levels.</string>
+    <string name="achievement_skin_collector_title">Style Collector</string>
+    <string name="achievement_skin_collector_desc">Unlock every ball and tube skin.</string>
+
+    <!-- About Screen -->
+    <string name="about_title">About</string>
+    <string name="about_version_label">Version</string>
+    <string name="about_version_code_label">Version Code</string>
+    <string name="about_description">An offline, ad-free Material 3 ball sort puzzle with mystery hidden balls and challenging levels.</string>
+    <string name="about_license_title">License</string>
+    <string name="about_license_content">The application code is licensed under the MIT License. All sounds are synthesized in-app and do not rely on commercial third-party assets. Open-source components are provided under their respective licenses.</string>
+    <string name="about_third_party_title">Open Source Licenses</string>
+    <string name="about_third_party_compose">Jetpack Compose and Material 3</string>
+    <string name="about_third_party_androidx">AndroidX Core, Lifecycle, Navigation, DataStore</string>
+    <string name="about_third_party_kotlin">Kotlin and Kotlin Coroutines</string>
+    <string name="about_third_party_license">Apache License 2.0</string>
+    <string name="about_privacy_title">Privacy</string>
+    <string name="about_privacy_content">This app works fully offline, requests no network permission, and does not collect, upload, or share personal data. Game progress and preferences stay on your device.</string>
+
+    <!-- Loading & Error -->
+    <string name="state_loading">Loading level…</string>
+    <string name="state_error">Failed to load. Please try again.</string>
+    <string name="action_retry">Retry</string>
+</resources>

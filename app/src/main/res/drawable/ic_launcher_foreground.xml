@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- Tube outline -->
+    <path
+        android:fillColor="#33FFFFFF"
+        android:strokeColor="#E2E8F0"
+        android:strokeWidth="3"
+        android:pathData="M38,24 L70,24 L70,70 C70,80 62,86 54,86 C46,86 38,80 38,70 Z" />
+    <!-- Bottom ball (Red) -->
+    <path
+        android:fillColor="#EF4444"
+        android:pathData="M54,60 A11,11 0 1,0 54,82 A11,11 0 1,0 54,60 Z" />
+    <!-- Middle ball (Amber) -->
+    <path
+        android:fillColor="#F59E0B"
+        android:pathData="M54,37 A11,11 0 1,0 54,59 A11,11 0 1,0 54,37 Z" />
+    <!-- Top floating ball (Sky Blue) -->
+    <path
+        android:fillColor="#38BDF8"
+        android:pathData="M54,12 A10,10 0 1,0 54,32 A10,10 0 1,0 54,12 Z" />
+</vector>
